@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>e-Dokumenty</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#eef1f7;
+}
+
+header{
+background:#0b2a6b;
+color:white;
+padding:18px;
+text-align:center;
+font-size:22px;
+}
+
+.container{
+max-width:420px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:white;
+border-radius:14px;
+padding:18px;
+margin-bottom:15px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+cursor:pointer;
+}
+
+.card:hover{
+transform:scale(1.02);
+}
+
+.popup{
+position:fixed;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:rgba(0,0,0,0.6);
+display:none;
+align-items:center;
+justify-content:center;
+}
+
+.popup-content{
+background:white;
+padding:25px;
+border-radius:12px;
+width:300px;
+text-align:center;
+}
+
+button{
+padding:8px 14px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+e-Dokumenty
+</header>
+
+<div class="container">
+
+<div class="card" onclick="openDoc('Dowód osobisty','ABC123456')">
+<h3>Dowód osobisty</h3>
+<p>Kliknij aby otworzyć</p>
+</div>
+
+<div class="card" onclick="openDoc('Prawo jazdy','Kategoria B')">
+<h3>Prawo jazdy</h3>
+<p>Kliknij aby otworzyć</p>
+</div>
+
+<div class="card" onclick="openDoc('Pojazd','Toyota Corolla')">
+<h3>Pojazdy</h3>
+<p>Kliknij aby zobaczyć</p>
+</div>
+
+</div>
+
+<div class="popup" id="popup">
+<div class="popup-content">
+
+<h2 id="docTitle"></h2>
+<p id="docInfo"></p>
+
+<button onclick="closeDoc()">Zamknij</button>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
